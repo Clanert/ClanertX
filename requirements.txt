@@ -1,0 +1,26 @@
+streamlit>=1.29
+numpy>=1.23
+pandas>=2.1
+matplotlib>=3.8
+windrose>=1.9.0
+streamlit-option-menu>=0.3.6
+folium>=0.15.1
+streamlit-folium>=0.18.0
+branca>=0.7.0
+
+# Interactive charts
+plotly>=5.22
+
+# Excel read/write support
+openpyxl>=3.1.2
+xlrd>=2.0.1
+XlsxWriter>=3.1.0
+
+# Word report export
+python-docx>=1.1.0
+
+# Images (safe for saving/embedding)
+Pillow>=10.0.0
+
+# Recommended (math & utils used in some features)
+scipy>=1.11
